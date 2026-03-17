@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /c/Users/30316/anaconda3 -path */pose/python.exe)",
+      "Bash(find /c/Users/30316/anaconda3 -path */pose/Scripts/python.exe)",
+      "Bash(find /c/Users/30316 -path *conda*envs/pose/python.exe)"
+    ]
+  }
+}
